@@ -146,7 +146,7 @@
 ||*nodesche*^
 ||*onething*^
 ||*onethingpcs*^
-||*p-cdn*^
+||*p-cdn*^$denyallow=spaceship-cdn.com
 ||*p2cdn*^
 ||*p2p-ali*^
 ||*p2p-log*^
